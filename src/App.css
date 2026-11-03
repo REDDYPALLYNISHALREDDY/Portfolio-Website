@@ -7,7 +7,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
 }
 
 html {
@@ -51,10 +51,10 @@ body,
 
 .glass {
   background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(15px);
-  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(90px);
+  -webkit-backdrop-filter: blur(45px);
   border-radius: 20px;
-  border: 1px solid rgb(0, 238, 255);
+  border: 1px solid rgb(24, 89, 253);
   box-shadow:
     0 0 20px rgba(0, 238, 255, 0.3) inset,
     0 0 15px rgba(255, 255, 255, 0.05);
@@ -69,14 +69,17 @@ body,
 }
 
 .accent {
-  color: #00ffff;
+  color: #0022ff;
+}
+.change {
+  color: chartreuse;
 }
 
 /* ===== PRIMARY BUTTONS ===== */
 
 .button-primary {
-  background: rgba(0, 255, 255, 0.15);
-  border: 1px solid #00ffff;
+  background: rgba(19, 87, 224, 0);
+  border: 1px solid #1194e5;
   padding: 12px 28px;
   border-radius: 30px;
   color: white;
@@ -134,7 +137,7 @@ section {
 }
 
 .navbar.scrolled {
-  backdrop-filter: blur(10px);
+  backdrop-filter: blur(20px);
   background: rgba(0, 0, 0, 0.3);
 }
 
@@ -148,7 +151,7 @@ section {
   background: linear-gradient(
     90deg,
     transparent,
-    #00f0ff,
+    #0008ff,
     transparent
   );
   filter: blur(4px);
@@ -159,7 +162,7 @@ section {
   text-decoration: none;
   padding: 8px 22px;
   border-radius: 50px;
-  border: 1px solid rgb(0, 255, 221);
+  border: 1px solid rgb(0, 119, 255);
   color: white;
   font-weight: 500;
   transition: 0.3s ease;
@@ -200,15 +203,15 @@ section {
 }
 
 .navbar a:hover {
-  color: #00f0ff;
-  border-color: #00f0ff;
+  color: #00e1ff;
+  border-color: #0026ff;
   box-shadow: 0 0 15px rgba(0, 255, 255, 0.8);
   transform: translateY(-3px);
 }
 
 .navbar a.active {
   color: #00f0ff;
-  border-color: #00f0ff;
+  border-color: #0022ff;
   box-shadow: 0 0 18px rgba(0, 240, 255, 0.8);
 }
 
@@ -514,7 +517,7 @@ section {
 .tech-stack span {
   padding: 5px 12px;
   border-radius: 20px;
-  border: 1px solid #00ffff;
+  border: 1px solid #3700ff;
   background: rgba(0, 255, 255, 0.1);
   font-size: 0.9rem;
   transition: 0.3s ease;
@@ -535,8 +538,8 @@ section {
 .project-buttons a {
   padding: 8px 18px;
   border-radius: 25px;
-  border: 2px solid #00f0ff;
-  color: #00f0ff;
+  border: 2px solid #55ff00;
+  color: #00ffd9;
   font-size: 13px;
   text-decoration: none;
   transition: 0.3s ease;
@@ -675,8 +678,8 @@ section {
   background: linear-gradient(
     90deg,
     transparent,
-    #00ffff,
-    #00ffff,
+    #ff8400,
+    #99ff00,
     transparent
   );
   box-shadow: 0 0 20px #00ffff;

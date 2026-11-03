@@ -47,7 +47,7 @@ function Hero() {
             <div className="hero-container">
                 <div className="hero-left">
                     <h1>
-                        REDDYPALLY <span className="accent">NISHAL REDDY</span>
+                        <span className="change">REDDYPALLY</span> <span className="accent">NISHAL REDDY</span>
                     </h1>
 
                     <h3 className="degree">B.Tech Computer Science Engineering Student</h3>
