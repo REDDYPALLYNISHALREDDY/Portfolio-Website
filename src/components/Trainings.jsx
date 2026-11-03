@@ -41,7 +41,7 @@ function Trainings() {
                     </div>
 
                     <div className="glass project-card">
-                        <h2 className="project-title">Certifies in C and Java Programming Course</h2>
+                        <h2 className="project-title">Certified in C and Java Programming Course</h2>
                         <p className="project-description">
                             Successfully completed foundational programming courses in C and Java (Jun 2023).
                         </p>
