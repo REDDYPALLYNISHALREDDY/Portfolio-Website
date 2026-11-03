@@ -11,16 +11,20 @@ function Projects() {
                         <h2 className="project-title">AI-Powered Government Welfare Scheme Assistant</h2>
 
                         <p className="project-description">
-                            Developed a full-stack AI-powered platform that simplifies government welfare scheme discovery by 
-                            providing personalized recommendations based on user needs and eligibility criteria.
+                            Developed a full-stack AI-powered platform providing personalized government welfare scheme recommendations based
+                            on user requirements, eligibility criteria, and scheme-specific information.
                         </p>
                         <p className="project-description">
-                            Implemented a Retrieval-Augmented Generation (RAG) pipeline using Qdrant, 
-                            Sentence Transformers and a locally hosted LLM to deliver context-aware answers grounded in scheme records and uploaded documents.
+                            Implemented a Retrieval-Augmented Generation (RAG) pipeline using LangChain, Qdrant, and Sentence Transformers
+                            to retrieve relevant information from government scheme documents and generate context-aware responses.
                         </p>
                         <p className="project-description">
-                            Engineered RESTful APIs with FastAPI and PostgreSQL, integrating JWT authentication, role-based access control, 
-                            document management and multilingual assistance.
+                            Designed an intelligent eligibility assessment system that evaluates user-provided details against scheme requirements
+                            and presents relevant schemes with supporting information for informed decision-making.
+                        </p>
+                        <p className="project-description">
+                            Integrated FastAPI, PostgreSQL, Hugging Face models, and deterministic Python eligibility rules to deliver multilingual
+                            AI assistance with references to official scheme documents.
                         </p>
 
                         <div className="tech-stack">
@@ -31,12 +35,81 @@ function Projects() {
                             <span>PostgreSQL</span>
                             <span>Qdrant</span>
                             <span>LangChain</span>
-                            <span>Hugging Face</span>
+                            <span>Hugging Face Transformers</span>
                         </div>
                         <div className="project-buttons">
                             <a href="https://github.com/REDDYPALLYNISHALREDDY/CIVINEX---Government-Welfare-Scheme-Assistant.git" target="_blank">GitHub</a>
                         </div>
                     </div>
+
+                    <div className="glass project-card">
+                        <h2 className="project-title">Smart Document Workflow & Automation Platform</h2>
+
+                        <p className="project-description">
+                            Developed a full-stack document workflow platform enabling users to upload, manage, share, and organize documents
+                            through a centralized interface with secure document access.
+                        </p>
+                        <p className="project-description">
+                            Implemented workflow creation, task assignment, approval processes, and role-based access control for Admin, Manager,
+                            and Employee users to support secure organizational collaboration.
+                        </p>
+                        <p className="project-description">
+                            Implemented document access and sharing controls to support secure collaboration, allowing users to manage document
+                            visibility and access according to ownership, permissions, and organizational roles.
+                        </p>
+                        <p className="project-description">
+                            Integrated FastAPI, PostgreSQL, SQLAlchemy, JWT authentication, and a responsive React interface, and deployed
+                            the application using Vercel and Render.
+                        </p>
+
+                        <div className="tech-stack">
+                            <span>React</span>
+                            <span>TypeScript</span>
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>PostgreSQL</span>
+                            <span>SQLAlchemy</span>
+                            <span>JWT Authentication</span>
+                            <span>RESTful APIs</span>
+                        </div>
+                        <div className="project-buttons">
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/SmartFlow---Document-WorkFlow-Engine.git" target="_blank">GitHub</a>
+                            <a href="https://smartflow-frontend-delta.vercel.app/" target="_blank">Live</a>
+                        </div>
+                    </div>
+
+                    <div className="glass project-card">
+                        <h2 className="project-title">Real Time Chat Application</h2>
+
+                        <p className="project-description">
+                            Developed a full-stack real-time chat application enabling users to exchange messages instantly through bidirectional
+                            communication and interactive conversations.
+                        </p>
+                        <p className="project-description">
+                            Implemented WebSocket-based messaging using Spring Boot and Socket.IO to support real-time message delivery,
+                            seamless communication, and efficient interaction between connected users.
+                        </p>
+                        <p className="project-description">
+                            Designed conversation management and message-history functionality to organize user interactions, maintain commu
+                            nication records, and provide a seamless chatting experience across the application.
+                        </p>
+                        <p className="project-description">
+                            Integrated MySQL for persistent storage of user information, conversations, and message history, and developed a
+                            responsive React interface supporting online/offline status and chat history
+                        </p>
+
+                        <div className="tech-stack">
+                            <span>React</span>
+                            <span>Spring Boot</span>
+                            <span>MySQL</span>
+                            <span>WebSocket</span>
+                            <span>Socket.IO</span>
+                        </div>
+                        <div className="project-buttons">
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/SYNORA-FRONTEND.git" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+
 
                     <div className="glass project-card">
                         <h2 className="project-title">Smart Project & Team Managment System</h2>
@@ -59,11 +132,11 @@ function Projects() {
                             <span>Node.js</span>
                             <span>Express.js</span>
                             <span>MongoDB</span>
-                            <span>REST API's</span>
+                            <span>RESTful APIs</span>
                         </div>
                         <div className="project-buttons">
                             <a href="https://github.com/REDDYPALLYNISHALREDDY/smart-project-management.git" target="_blank">GitHub</a>
-                            <a href="https://smart-project-management-hazel.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+                            <a href="https://smart-project-management-hazel.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
                         </div>
                     </div>
 
@@ -88,39 +161,12 @@ function Projects() {
                             <span>Node.js</span>
                             <span>Express.js</span>
                             <span>MongoDB</span>
-                            <span>JWT</span>
-                            <span>REST API's</span>
+                            <span>JWT Authentication</span>
+                            <span>RESTful APIs</span>
                         </div>
                         <div className="project-buttons">
                             <a href="https://github.com/REDDYPALLYNISHALREDDY/E-Commerce-Platform.git" target="_blank">GitHub</a>
-                            <a href="https://e-commerce-platform-kappa-azure.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo</a>
-                        </div>
-                    </div>
-
-                    <div className="glass project-card">
-                        <h2 className="project-title">Real Time Chat Application</h2>
-
-                        <p className="project-description">
-                            Developed a full-stack real-time chat application with secure JWT authentication, 
-                            RESTful APIs, and Socket.IO for instant bi-directional communication between users.
-                        </p>
-                        <p className="project-description">
-                            Built responsive chat interfaces with real-time messaging, 
-                            user conversations, online/offline status, and efficient message management using React and MySQL.
-                        </p>
-                        <p className="project-description">
-                            Designed scalable backend services with Spring Boot and integrated WebSocket-based communication(STOMP) for low-latency messaging, 
-                            while utilizing Git & GitHub for version control and collaborative development.
-                        </p>
-
-                        <div className="tech-stack">
-                            <span>React</span>
-                            <span>Spring Boot</span>
-                            <span>MySQL</span>
-                            <span>Socket API</span>
-                        </div>
-                        <div className="project-buttons">
-                            <a href="https://github.com/REDDYPALLYNISHALREDDY/SYNORA-FRONTEND.git" target="_blank">GitHub</a>
+                            <a href="https://e-commerce-platform-kappa-azure.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
                         </div>
                     </div>
                 </div>

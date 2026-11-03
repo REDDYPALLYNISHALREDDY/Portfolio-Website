@@ -110,6 +110,7 @@ function Hero() {
                         <div className="stat-card">8.73 CGPA</div>
                         <div className="stat-card">MERN Stack</div>
                         <div className="stat-card">Quick Learner</div>
+                        <div className="stat-card">Software Developer</div>
                     </div>
                 </div>
 
