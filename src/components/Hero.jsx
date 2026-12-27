@@ -6,14 +6,14 @@ import { FaGithub, FaLinkedin } from "react-icons/fa";
 function Hero() {
 
     const roles = [
-        "Aspiring Software Developer",
-        "Web Developer",
-        "Java Developer",
-        "Android Developer",
-        "MERN Stack Enthusiast",
-        "Problem Solver",
-        "Tech Explorer"
-    ];
+    "Full-Stack Software Engineer",
+    "Backend & API Architect",
+    "AI & RAG Systems Builder",
+    "MERN Stack Developer",
+    "Java & Spring Boot Developer",
+    "Real-Time Web Innovator",
+    "Relentless Problem Solver"
+];
 
     const [text, setText] = useState("");
     const [roleIndex, setRoleIndex] = useState(0);
@@ -90,20 +90,25 @@ function Hero() {
                         </a>
                     </div>
                     <p className="hero-statement">
-                        — Full-Stack Developer focused on building scalable, secure, and high-performance web applications 
-                        using the MERN stack. 
+                        — Full-Stack Developer specializing in engineering scalable, 
+                        secure web applications using the MERN stack, 
+                        with a strong focus on building end-to-end systems that handle real-world traffic and business workflows reliably.
                     </p>
                     <p className="hero-statement">
-                        — Experienced in developing RESTful APIs, authentication systems, real-time applications, and 
-                        responsive user interfaces with a strong focus on clean architecture and maintainable code.
+                        — Proficient in designing RESTful APIs, authentication systems, and real-time features alongside responsive user interfaces, 
+                        grounded in clean architecture, modular design, and maintainable code practices.
                     </p>
                     <p className="hero-statement">
-                        — Proven ability to turn real-world requirements into practical, production-ready solutions 
-                        while continuously improving performance, reliability, and user experience.
+                        — Experienced in modeling relational and NoSQL databases, optimizing query performance, and containerizing applications with Docker to ensure consistent, 
+                        repeatable deployments across development and production environments.
                     </p>
                     <p className="hero-statement">
-                        — Passionate about solving complex problems, learning modern technologies, and 
-                        building software that creates meaningful impact.
+                        — Skilled at translating complex, real-world requirements into practical, 
+                        production-ready software while continuously refining system reliability, error handling, and overall user experience.
+                    </p>
+                    <p className="hero-statement">
+                        — Committed to sharpening algorithmic problem-solving, exploring modern backend and AI-driven engineering patterns, 
+                        and collaborating effectively to deliver software that creates measurable impact.
                     </p>
                     <div className="hero-stats">
                         <div className="stat-card">5+ Projects</div>
@@ -116,7 +121,7 @@ function Hero() {
 
                 <div className="hero-right">
                     <div className="photo-wrapper">
-                        <img src="NISHAL's PHOTO.jpg"  className="hero-img" />
+                        <img src="NISHAL's PHOTO 1.png"  className="hero-img" />
                     </div>
                 </div>
             </div>

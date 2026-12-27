@@ -1,10 +1,9 @@
 import "../App.css";
-import {FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope } from "react-icons/fa";
 import { useRef } from "react";
 import emailjs from "@emailjs/browser";
 
 function Contact() {
-
     const form = useRef();
 
     const sendEmail = (e) => {
@@ -18,30 +17,46 @@ function Contact() {
         )
         .then(
             () => {
-                alert("Message sent successfully 🚀");
+                alert("Message sent successfully.");
+                form.current.reset();
             },
             (error) => {
-                alert("Failed to send message ❌");
-                console.log(error.text);
+                alert("Failed to send message. Please try again.");
+                console.error(error.text);
             }
         );
+    };
 
-        e.target.reset();
-    }
     return (
         <section id="contact" className="contact-section">
             <h1 className="section-title">CONTACT</h1>
-            
+
             <div className="contact-container glass">
                 <p className="contact-text">
-                    I'm open to internships, collaborations, and exciting tech discussions.
-                    Let's build something impactful.
+                    Open to software engineering internships, full-stack collaborations, and technical discussions.
+                    Reach out and let&apos;s build something impactful.
                 </p>
 
                 <div className="contact-info">
-                    <a href="https://mailto:nishalreddyreddypally724@gmail.com" className="contact-btn"><FaEnvelope /> Email</a>
-                    <a href="https://github.com/REDDYPALLYNISHALREDDY" target="_blank" className="contact-btn"><FaGithub /> GitHub</a>
-                    <a href="https://www.linkedin.com/in/reddypally-nishal-reddy-8835b0370" target="_blank" className="contact-btn"><FaLinkedin /> LinkedIn</a>
+                    <a href="mailto:nishalreddyreddypally724@gmail.com" className="contact-btn">
+                        <FaEnvelope /> Email
+                    </a>
+                    <a
+                        href="https://github.com/REDDYPALLYNISHALREDDY"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="contact-btn"
+                    >
+                        <FaGithub /> GitHub
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/reddypally-nishal-reddy-8835b0370"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="contact-btn"
+                    >
+                        <FaLinkedin /> LinkedIn
+                    </a>
                 </div>
 
                 <form ref={form} onSubmit={sendEmail} className="contact-form">
@@ -52,7 +67,7 @@ function Contact() {
                 </form>
             </div>
         </section>
-    )
+    );
 }
 
-export default Contact
+export default Contact;

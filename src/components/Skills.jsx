@@ -38,34 +38,34 @@ function Skills() {
                             <p>Spring Boot</p>
                             <p>REST APIs</p>
                             <p>Socket.IO</p>
-                            <p>JWT Authentication</p>
+                            <p>JWT</p>
                             <p>RBAC</p>
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>Databases & ORM</h3>
+                            <h3>Databases &amp; ORM</h3>
                             <p>PostgreSQL</p>
                             <p>MySQL</p>
                             <p>MongoDB</p>
-                            <p>Qdrant (Vector Database)</p>
+                            <p>Qdrant</p>
                             <p>SQLAlchemy</p>
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>AI & ML</h3>
-                            <p>Retrieval Augmented Generation (RAG)</p>
+                            <h3>AI &amp; ML</h3>
+                            <p>Retrieval-Augmented Generation (RAG)</p>
                             <p>LangChain</p>
                             <p>Hugging Face Transformers</p>
+                            <p>Sentence Transformers</p>
                             <p>Embeddings</p>
                             <p>Prompt Engineering</p>
                             <p>scikit-learn</p>
-                            <p>Sentence Transformers</p>
                             <p>Natural Language Processing</p>
                             <p>Deep Learning</p>
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>DevOps & Deployment</h3>
+                            <h3>DevOps &amp; Deployment</h3>
                             <p>Git</p>
                             <p>GitHub</p>
                             <p>Docker</p>
@@ -77,7 +77,7 @@ function Skills() {
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>Testing & Tools</h3>
+                            <h3>Testing &amp; Tools</h3>
                             <p>Playwright</p>
                             <p>Postman</p>
                             <p>Swagger</p>
@@ -89,29 +89,25 @@ function Skills() {
 
                         <div className="glass skill-card">
                             <h3>Core Competencies</h3>
-                            <p>Data Structures and Algorithms</p>
-                            <p>Object Oriented Programming</p>
+                            <p>Data Structures &amp; Algorithms</p>
+                            <p>Object-Oriented Programming</p>
                             <p>Problem Solving</p>
                             <p>Logical Thinking</p>
                         </div>
 
                         <div className="glass skill-card">
                             <h3>Core Subjects</h3>
-                            <p>DevOps</p>
-                            <p>Cloud Computing</p>
+                            <p>Database Management Systems</p>
                             <p>Operating Systems</p>
                             <p>Computer Networks</p>
                             <p>Software Engineering</p>
-                            <p>Database Management Systems</p>
-                            <p>Natural Language Processing</p>
-                            <p>Artificial Intelligence & Machine Learning</p>
-                            <p>Deep Learning</p>
+                            <p>Cloud Computing</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-    )
+    );
 }
 
-export default Skills
+export default Skills;

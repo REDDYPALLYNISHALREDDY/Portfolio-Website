@@ -8,11 +8,11 @@ function Projects() {
                     <h1 className="section-title">PROJECTS</h1>
 
                     <div className="glass project-card">
-                        <h2 className="project-title">Multilingual Welfare Scheme Retrieval & Eligibility Engine</h2>
+                        <h2 className="project-title">Multilingual Welfare Scheme Retrieval &amp; Eligibility Engine</h2>
 
                         <p className="project-description">
                             Architected a retrieval-augmented generation pipeline indexing official government scheme documents into a vector
-                            database with dense embeddings, text chunking, and metadata to ground answers and curb LLM hallucinations.
+                            database with dense embeddings, text chunking, and metadata filtering to ground answers and curb LLM hallucinations.
                         </p>
                         <p className="project-description">
                             Designed a deterministic eligibility evaluator validating user attributes (age, income, category, and location) against
@@ -20,7 +20,7 @@ function Projects() {
                         </p>
                         <p className="project-description">
                             Delivered query support across English, Telugu, Hindi, and Tamil, attaching verifiable source-document citations to
-                            every generated output, enabling user verification, factual traceability, and reliable cross-language auditability.
+                            every generated output to enable user verification, factual traceability, and cross-language auditability.
                         </p>
                         <p className="project-description">
                             Orchestrated end-to-end inference flows combining semantic search with normalized relational records to surface ranked
@@ -38,28 +38,28 @@ function Projects() {
                             <span>Sentence Transformers</span>
                         </div>
                         <div className="project-buttons">
-                            <a href="https://github.com/REDDYPALLYNISHALREDDY/CIVINEX---Government-Welfare-Scheme-Assistant.git" target="_blank">GitHub</a>
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/CIVINEX---Government-Welfare-Scheme-Assistant.git" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </div>
                     </div>
 
                     <div className="glass project-card">
-                        <h2 className="project-title">Edge Gate - Automated Localization & Visual QA Suite </h2>
+                        <h2 className="project-title">Edge Gate - Automated Localization &amp; Visual QA Suite</h2>
 
                         <p className="project-description">
                             Developed a headless Chromium scanner covering multi-page routes and viewports (1280 × 720, 375 × 812), SPA
-                            localStorage keys, glossary assertions, and volatile in-memory-only auth credentials without disk/log persistence.
+                            localStorage keys, glossary assertions, and volatile in-memory-only auth credentials without disk or log persistence.
                         </p>
                         <p className="project-description">
-                            Automatedpseudo-locale stress passes (expanded, accented, bracketed text preserving {"{{name}}"} placeholders) alongside
+                            Automated pseudo-locale stress passes (expanded, accented, and bracketed text preserving {"{{name}}"} placeholders) alongside
                             offline Lingua script identification across four locales (en, te, hi, ta) to flag leaked copy and mixed scripts.
                         </p>
                         <p className="project-description">
-                            Constructed triage views with pass-rate analytics, severity breakdowns (CRITICAL to LOW), baseline-vs-target screen
-                            shot diffs, DOM width/height deltas, console traces, and JSON reports to accelerate UI regression debugging.
+                            Constructed triage views with pass-rate analytics, severity breakdowns (CRITICAL to LOW), baseline-vs-target
+                            screenshot diffs, DOM width/height deltas, console traces, and JSON reports to accelerate UI regression debugging.
                         </p>
                         <p className="project-description">
                             Containerized dual relational and NoSQL data stores using .env secret isolation and health probes, paired with uptime
-                            telemetry and threshold-based CI release gates enforcing critical-issue caps before merging new pull requests.
+                            telemetry and threshold-based CI release gates enforcing critical-issue caps before merging pull requests.
                         </p>
 
                         <div className="tech-stack">
@@ -75,7 +75,7 @@ function Projects() {
                             <span>Maven</span>
                         </div>
                         <div className="project-buttons">
-                            <a href="https://github.com/REDDYPALLYNISHALREDDY/EDGEGATE.git" target="_blank">GitHub</a>
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/EDGEGATE.git" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </div>
                     </div>
 
@@ -110,72 +110,72 @@ function Projects() {
                             <span>Web Speech API</span>
                         </div>
                         <div className="project-buttons">
-                            <a href="https://github.com/REDDYPALLYNISHALREDDY/WINKWIRE.git" target="_blank">GitHub</a>
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/WINKWIRE.git" target="_blank" rel="noopener noreferrer">GitHub</a>
                         </div>
                     </div>
 
                     <div className="glass project-card">
-                        <h2 className="project-title">Smart Document Workflow & Automation Platform</h2>
+                        <h2 className="project-title">Smart Document Workflow &amp; Automation Platform</h2>
 
                         <p className="project-description">
-                            Developed a full-stack document workflow platform enabling users to upload, manage, share, and organize documents
-                            through a centralized interface with secure document access.
+                            Engineered a centralized full-stack document management platform enabling teams to upload, organize, and track
+                            lifecycle states across business files through a clean, responsive workspace.
                         </p>
                         <p className="project-description">
-                            Implemented workflow creation, task assignment, approval processes, and role-based access control for Admin, Manager,
-                            and Employee users to support secure organizational collaboration.
+                            Implemented structured workflow routing, task assignment, and multi-stage approval pipelines with role-based access
+                            control tailored for Admin, Manager, and Employee permissions.
                         </p>
                         <p className="project-description">
-                            Implemented document access and sharing controls to support secure collaboration, allowing users to manage document
-                            visibility and access according to ownership, permissions, and organizational roles.
+                            Enforced granular visibility and sharing policies mapped to document ownership and organizational hierarchy to
+                            safeguard sensitive records during cross-team collaboration.
                         </p>
                         <p className="project-description">
-                            Integrated FastAPI, PostgreSQL, SQLAlchemy, JWT authentication, and a responsive React interface, and deployed
-                            the application using Vercel and Render.
+                            Paired a typed React frontend with FastAPI, PostgreSQL, SQLAlchemy, and JWT authentication, delivering production
+                            deployments on Vercel and Render.
                         </p>
 
                         <div className="tech-stack">
-                            <span>React</span>
+                            <span>React.js</span>
                             <span>TypeScript</span>
                             <span>Python</span>
                             <span>FastAPI</span>
                             <span>PostgreSQL</span>
                             <span>SQLAlchemy</span>
-                            <span>JWT Authentication</span>
+                            <span>JWT</span>
                             <span>RESTful APIs</span>
                         </div>
                         <div className="project-buttons">
-                            <a href="https://github.com/REDDYPALLYNISHALREDDY/SmartFlow---Document-WorkFlow-Engine.git" target="_blank">GitHub</a>
-                            <a href="https://smartflow-frontend-delta.vercel.app/" target="_blank">Live</a>
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/SmartFlow---Document-WorkFlow-Engine.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="https://smartflow-frontend-delta.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
                         </div>
                     </div>
 
-
                     <div className="glass project-card">
-                        <h2 className="project-title">Smart Project & Team Managment System</h2>
+                        <h2 className="project-title">Smart Project &amp; Team Management System</h2>
 
                         <p className="project-description">
-                            Developed a full-stack MERN Project and Team Management Platform with secure JWT authentication,
-                            role-based access control, and RESTful APIs using Express.js and MongoDB.
+                            Architected a full-stack MERN collaboration platform featuring JWT authentication, role-based access control, and
+                            modular RESTful APIs built with Express.js and MongoDB.
                         </p>
                         <p className="project-description">
-                            Built modules for project management, task assignment, team collaboration, and progress tracking, along
-                            with a responsive user interface to improve productivity across devices.
+                            Developed dedicated modules for project planning, task delegation, milestone tracking, and team coordination across a
+                            responsive interface optimized for desktop and mobile workflows.
                         </p>
                         <p className="project-description">
-                            Utilized Git & GitHub for version control and collaborative development while designing scalable backend
-                            services for efficient project and task management.
+                            Designed normalized backend schemas and structured API routes to support reliable state updates, clear status
+                            reporting, and maintainable team codebases via Git and GitHub.
                         </p>
 
                         <div className="tech-stack">
-                            <span>React</span>
+                            <span>React.js</span>
                             <span>Node.js</span>
                             <span>Express.js</span>
                             <span>MongoDB</span>
+                            <span>JWT</span>
                             <span>RESTful APIs</span>
                         </div>
                         <div className="project-buttons">
-                            <a href="https://github.com/REDDYPALLYNISHALREDDY/smart-project-management.git" target="_blank">GitHub</a>
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/smart-project-management.git" target="_blank" rel="noopener noreferrer">GitHub</a>
                             <a href="https://smart-project-management-hazel.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
                         </div>
                     </div>
@@ -184,35 +184,35 @@ function Projects() {
                         <h2 className="project-title">Nexora - E-Commerce Platform</h2>
 
                         <p className="project-description">
-                            Developed a full-stack MERN E-Commerce Platform with secure JWT authentication, role-based access
-                            control, and RESTful APIs using Express.js and MongoDB for efficient data management
+                            Built a full-stack MERN storefront secured with JWT authentication, role-based authorization, and scalable Express.js
+                            RESTful APIs backed by MongoDB for catalog and order processing.
                         </p>
                         <p className="project-description">
-                            Built an Admin Dashboard to manage products, categories, users, and orders with complete CRUD operations, 
-                            while implementing shopping cart, wishlist, product search, and responsive UI
+                            Engineered an administrative dashboard with full CRUD operations for products, categories, users, and orders alongside
+                            customer-facing cart, wishlist, and search experiences.
                         </p>
-                        <p className="project=description">
-                            Deployed the frontend on Vercel and backend on Render with MongoDB Atlas, and utilized Git & GitHub
-                            for version control and collaborative development.
+                        <p className="project-description">
+                            Deployed the frontend on Vercel and backend services on Render with MongoDB Atlas, maintaining clean version-controlled
+                            releases through Git and GitHub.
                         </p>
 
                         <div className="tech-stack">
-                            <span>React</span>
+                            <span>React.js</span>
                             <span>Node.js</span>
                             <span>Express.js</span>
                             <span>MongoDB</span>
-                            <span>JWT Authentication</span>
+                            <span>JWT</span>
                             <span>RESTful APIs</span>
                         </div>
                         <div className="project-buttons">
-                            <a href="https://github.com/REDDYPALLYNISHALREDDY/E-Commerce-Platform.git" target="_blank">GitHub</a>
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/E-Commerce-Platform.git" target="_blank" rel="noopener noreferrer">GitHub</a>
                             <a href="https://e-commerce-platform-kappa-azure.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-    )
+    );
 }
 
-export default Projects
+export default Projects;
