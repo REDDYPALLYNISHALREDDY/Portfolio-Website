@@ -54,7 +54,7 @@ body,
   backdrop-filter: blur(90px);
   -webkit-backdrop-filter: blur(45px);
   border-radius: 20px;
-  border: 1px solid rgb(24, 89, 253);
+  border: 5px solid rgb(24, 230, 253);
   box-shadow:
     0 0 20px rgba(0, 238, 255, 0.3) inset,
     0 0 15px rgba(255, 255, 255, 0.05);
@@ -69,17 +69,17 @@ body,
 }
 
 .accent {
-  color: #0022ff;
+  color: #0ff5ed;
 }
 .change {
-  color: chartreuse;
+  color: rgb(0, 208, 255);
 }
 
 /* ===== PRIMARY BUTTONS ===== */
 
 .button-primary {
   background: rgba(19, 87, 224, 0);
-  border: 1px solid #1194e5;
+  border: 4px solid #0affe7;
   padding: 12px 28px;
   border-radius: 30px;
   color: white;
@@ -92,8 +92,8 @@ body,
 }
 
 .button-primary:hover {
-  background: #00ffff;
-  color: #000;
+  background: #00ffe1;
+  color: black;
   box-shadow: 0 0 25px #00ffff;
 }
 
@@ -151,7 +151,7 @@ section {
   background: linear-gradient(
     90deg,
     transparent,
-    #0008ff,
+    #00d9ff,
     transparent
   );
   filter: blur(4px);
@@ -162,7 +162,7 @@ section {
   text-decoration: none;
   padding: 8px 22px;
   border-radius: 50px;
-  border: 1px solid rgb(0, 119, 255);
+  border: 4px solid rgb(0, 255, 225);
   color: white;
   font-weight: 500;
   transition: 0.3s ease;
@@ -204,7 +204,7 @@ section {
 
 .navbar a:hover {
   color: #00e1ff;
-  border-color: #0026ff;
+  border-color: #00ffee;
   box-shadow: 0 0 15px rgba(0, 255, 255, 0.8);
   transform: translateY(-3px);
 }
@@ -364,7 +364,7 @@ section {
 .hero-img {
   width: 100%;
   height: 100%;
-  border-radius: 50%;
+  border-radius: 30%;
   object-fit: cover;
   position: relative;
   z-index: 1;
@@ -422,7 +422,7 @@ section {
 
 .about-text {
   line-height: 1.8;
-  color: whitesmoke;
+  color: white;
   margin-bottom: 30px;
 }
 
@@ -449,7 +449,7 @@ section {
 .about-tags span {
   padding: 8px 18px;
   border-radius: 25px;
-  border: 1px solid rgba(0, 240, 255, 0.5);
+  border: 2px solid rgba(0, 238, 255, 0.918);
   background: rgba(0, 240, 255, 0.05);
   font-size: 14px;
   transition: 0.3s ease;
@@ -466,7 +466,7 @@ section {
   display: inline-block;
   padding: 12px 25px;
   border-radius: 30px;
-  border: 1px solid #00ffff;
+  border: 2px solid #00ffff;
   background: rgba(0, 255, 255, 0.1);
   font-weight: 500;
   transition: 0.3s ease;
@@ -500,7 +500,7 @@ section {
 }
 
 .project-description {
-  color: whitesmoke;
+  color: white;
   line-height: 1.7;
   margin-bottom: 25px;
 }
@@ -517,7 +517,7 @@ section {
 .tech-stack span {
   padding: 5px 12px;
   border-radius: 20px;
-  border: 1px solid #3700ff;
+  border: 3px solid #00ffe1;
   background: rgba(0, 255, 255, 0.1);
   font-size: 0.9rem;
   transition: 0.3s ease;
@@ -538,7 +538,7 @@ section {
 .project-buttons a {
   padding: 8px 18px;
   border-radius: 25px;
-  border: 2px solid #55ff00;
+  border: 4px solid #00f7ff;
   color: #00ffd9;
   font-size: 13px;
   text-decoration: none;
@@ -678,8 +678,8 @@ section {
   background: linear-gradient(
     90deg,
     transparent,
-    #ff8400,
-    #99ff00,
+    #00fbff,
+    #0048ff,
     transparent
   );
   box-shadow: 0 0 20px #00ffff;
@@ -744,7 +744,7 @@ section {
   border-radius: 30px;
   background: rgba(0, 255, 255, 0.05);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(0, 255, 255, 0.868);
+  border: 3px solid rgba(0, 255, 255, 0.868);
   font-size: 14px;
   transition: 0.4s ease;
   cursor: default;
@@ -769,7 +769,7 @@ section {
 
 .edu-note {
   font-size: 13px;
-  color: whitesmoke;
+  color: white;
   margin-top: 10px;
 }
 
@@ -842,7 +842,7 @@ section {
 .contact-form textarea {
   padding: 10px;
   border-radius: 10px;
-  border: 1px solid rgba(0, 238, 255, 0.71);
+  border: 2px solid rgb(0, 255, 242);
   background: rgba(0, 0, 0, 0.65);
   color: white;
   outline: none;
@@ -871,7 +871,7 @@ section {
 .contact-btn {
   padding: 8px 20px;
   border-radius: 25px;
-  border: 1px solid #00f0ff;
+  border: 3px solid #00f0ff;
   color: #00f0ff;
   text-decoration: none;
   font-size: 13px;

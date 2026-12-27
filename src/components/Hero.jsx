@@ -106,7 +106,7 @@ function Hero() {
                         building software that creates meaningful impact.
                     </p>
                     <div className="hero-stats">
-                        <div className="stat-card">3+ Projects</div>
+                        <div className="stat-card">5+ Projects</div>
                         <div className="stat-card">8.73 CGPA</div>
                         <div className="stat-card">MERN Stack</div>
                         <div className="stat-card">Quick Learner</div>

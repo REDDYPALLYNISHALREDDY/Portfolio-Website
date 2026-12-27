@@ -9,68 +9,82 @@ function Skills() {
 
                     <div className="skills-grid">
                         <div className="glass skill-card">
-                            <h3>Programming Languages</h3>
+                            <h3>Languages</h3>
                             <p>Java</p>
                             <p>Python</p>
-                            <p>C</p>
                             <p>JavaScript</p>
                             <p>TypeScript</p>
+                            <p>SQL</p>
+                            <p>C</p>
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>Frontend Development</h3>
-                            <p>React.js</p>
+                            <h3>Frontend</h3>
                             <p>HTML5</p>
                             <p>CSS3</p>
+                            <p>React.js</p>
+                            <p>Angular</p>
                             <p>Tailwind CSS</p>
+                            <p>Vite</p>
+                            <p>WebRTC</p>
+                            <p>Web Speech API</p>
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>Backend Development</h3>
-                            <p>FastAPI</p>
-                            <p>Spring Boot</p>
+                            <h3>Backend</h3>
                             <p>Node.js</p>
                             <p>Express.js</p>
-                            <p>RESTful APIs</p>
+                            <p>FastAPI</p>
+                            <p>Spring Boot</p>
+                            <p>REST APIs</p>
+                            <p>Socket.IO</p>
                             <p>JWT Authentication</p>
+                            <p>RBAC</p>
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>Databases</h3>
-                            <p>MySQL</p>
+                            <h3>Databases & ORM</h3>
                             <p>PostgreSQL</p>
+                            <p>MySQL</p>
                             <p>MongoDB</p>
                             <p>Qdrant (Vector Database)</p>
-                            <p>SQLite</p>
+                            <p>SQLAlchemy</p>
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>AI & Machine Learning</h3>
+                            <h3>AI & ML</h3>
                             <p>Retrieval Augmented Generation (RAG)</p>
                             <p>LangChain</p>
                             <p>Hugging Face Transformers</p>
+                            <p>Embeddings</p>
+                            <p>Prompt Engineering</p>
                             <p>scikit-learn</p>
                             <p>Sentence Transformers</p>
+                            <p>Natural Language Processing</p>
+                            <p>Deep Learning</p>
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>DevOps &  Cloud</h3>
+                            <h3>DevOps & Deployment</h3>
                             <p>Git</p>
                             <p>GitHub</p>
                             <p>Docker</p>
-                            <p>CI/CD Pipeline</p>
+                            <p>GitHub Actions</p>
                             <p>Linux</p>
                             <p>Vercel</p>
                             <p>Render</p>
+                            <p>Railway</p>
                         </div>
 
                         <div className="glass skill-card">
-                            <h3>Development Tools</h3>
-                            <p>VS Code</p>
+                            <h3>Testing & Tools</h3>
+                            <p>Playwright</p>
                             <p>Postman</p>
                             <p>Swagger</p>
-                            <p>Jest</p>
-                            <p>PyTest</p>
+                            <p>Maven</p>
+                            <p>VS Code</p>
+                            <p>npm</p>
+                            <p>pip</p>
                         </div>
 
                         <div className="glass skill-card">
@@ -91,6 +105,7 @@ function Skills() {
                             <p>Database Management Systems</p>
                             <p>Natural Language Processing</p>
                             <p>Artificial Intelligence & Machine Learning</p>
+                            <p>Deep Learning</p>
                         </div>
                     </div>
                 </div>

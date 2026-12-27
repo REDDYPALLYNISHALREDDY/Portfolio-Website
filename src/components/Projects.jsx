@@ -8,37 +8,109 @@ function Projects() {
                     <h1 className="section-title">PROJECTS</h1>
 
                     <div className="glass project-card">
-                        <h2 className="project-title">AI-Powered Government Welfare Scheme Assistant</h2>
+                        <h2 className="project-title">Multilingual Welfare Scheme Retrieval & Eligibility Engine</h2>
 
                         <p className="project-description">
-                            Developed a full-stack AI-powered platform providing personalized government welfare scheme recommendations based
-                            on user requirements, eligibility criteria, and scheme-specific information.
+                            Architected a retrieval-augmented generation pipeline indexing official government scheme documents into a vector
+                            database with dense embeddings, text chunking, and metadata to ground answers and curb LLM hallucinations.
                         </p>
                         <p className="project-description">
-                            Implemented a Retrieval-Augmented Generation (RAG) pipeline using LangChain, Qdrant, and Sentence Transformers
-                            to retrieve relevant information from government scheme documents and generate context-aware responses.
+                            Designed a deterministic eligibility evaluator validating user attributes (age, income, category, and location) against
+                            structured policy rules to produce transparent qualification statuses with detailed pass/fail reason breakdowns.
                         </p>
                         <p className="project-description">
-                            Designed an intelligent eligibility assessment system that evaluates user-provided details against scheme requirements
-                            and presents relevant schemes with supporting information for informed decision-making.
+                            Delivered query support across English, Telugu, Hindi, and Tamil, attaching verifiable source-document citations to
+                            every generated output, enabling user verification, factual traceability, and reliable cross-language auditability.
                         </p>
                         <p className="project-description">
-                            Integrated FastAPI, PostgreSQL, Hugging Face models, and deterministic Python eligibility rules to deliver multilingual
-                            AI assistance with references to official scheme documents.
+                            Orchestrated end-to-end inference flows combining semantic search with normalized relational records to surface ranked
+                            recommendations, unmet criteria, match summaries, and supporting evidence through a unified API response.
                         </p>
 
                         <div className="tech-stack">
-                            <span>React</span>
+                            <span>React.js</span>
                             <span>TypeScript</span>
                             <span>Python</span>
                             <span>FastAPI</span>
                             <span>PostgreSQL</span>
                             <span>Qdrant</span>
                             <span>LangChain</span>
-                            <span>Hugging Face Transformers</span>
+                            <span>Sentence Transformers</span>
                         </div>
                         <div className="project-buttons">
                             <a href="https://github.com/REDDYPALLYNISHALREDDY/CIVINEX---Government-Welfare-Scheme-Assistant.git" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+
+                    <div className="glass project-card">
+                        <h2 className="project-title">Edge Gate - Automated Localization & Visual QA Suite </h2>
+
+                        <p className="project-description">
+                            Developed a headless Chromium scanner covering multi-page routes and viewports (1280 × 720, 375 × 812), SPA
+                            localStorage keys, glossary assertions, and volatile in-memory-only auth credentials without disk/log persistence.
+                        </p>
+                        <p className="project-description">
+                            Automatedpseudo-locale stress passes (expanded, accented, bracketed text preserving {"{{name}}"} placeholders) alongside
+                            offline Lingua script identification across four locales (en, te, hi, ta) to flag leaked copy and mixed scripts.
+                        </p>
+                        <p className="project-description">
+                            Constructed triage views with pass-rate analytics, severity breakdowns (CRITICAL to LOW), baseline-vs-target screen
+                            shot diffs, DOM width/height deltas, console traces, and JSON reports to accelerate UI regression debugging.
+                        </p>
+                        <p className="project-description">
+                            Containerized dual relational and NoSQL data stores using .env secret isolation and health probes, paired with uptime
+                            telemetry and threshold-based CI release gates enforcing critical-issue caps before merging new pull requests.
+                        </p>
+
+                        <div className="tech-stack">
+                            <span>Angular</span>
+                            <span>Java</span>
+                            <span>Spring Boot</span>
+                            <span>REST APIs</span>
+                            <span>Playwright</span>
+                            <span>MySQL</span>
+                            <span>MongoDB</span>
+                            <span>Docker</span>
+                            <span>GitHub Actions</span>
+                            <span>Maven</span>
+                        </div>
+                        <div className="project-buttons">
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/EDGEGATE.git" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+
+                    <div className="glass project-card">
+                        <h2 className="project-title">WinkWire - Voice-First Real-Time Communication Platform</h2>
+
+                        <p className="project-description">
+                            Built a responsive direct and group messaging workspace with role-based administration, live polls, emoji reactions,
+                            replies, edits, scoped deletion (self/everyone), archiving, and history export across web and mobile devices.
+                        </p>
+                        <p className="project-description">
+                            Engineered a hands-free assistant using regex intent parsing, Levenshtein fuzzy matching, and custom event routing to
+                            drive navigation, media pickers, recorded memos, and form dictation without relying on manual keyboard input.
+                        </p>
+                        <p className="project-description">
+                            Integrated peer-to-peer audio and video calling with mic and camera toggles, online presence, typing indicators, read
+                            receipts, and optimistic delivery backed by automatic retries to keep chats synced across intermittent networks.
+                        </p>
+                        <p className="project-description">
+                            Implemented invite-based ephemeral rooms with configurable TTL timers and burn-on-empty cleanup, alongside file
+                            uploads featuring client-side size validation and transfer progress bars for temporary, self-clearing media sharing.
+                        </p>
+
+                        <div className="tech-stack">
+                            <span>Vite</span>
+                            <span>React.js</span>
+                            <span>Tailwind CSS</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>Socket.IO</span>
+                            <span>WebRTC</span>
+                            <span>Web Speech API</span>
+                        </div>
+                        <div className="project-buttons">
+                            <a href="https://github.com/REDDYPALLYNISHALREDDY/WINKWIRE.git" target="_blank">GitHub</a>
                         </div>
                     </div>
 
@@ -78,38 +150,6 @@ function Projects() {
                         </div>
                     </div>
 
-                    <div className="glass project-card">
-                        <h2 className="project-title">Real Time Chat Application</h2>
-
-                        <p className="project-description">
-                            Developed a full-stack real-time chat application enabling users to exchange messages instantly through bidirectional
-                            communication and interactive conversations.
-                        </p>
-                        <p className="project-description">
-                            Implemented WebSocket-based messaging using Spring Boot and Socket.IO to support real-time message delivery,
-                            seamless communication, and efficient interaction between connected users.
-                        </p>
-                        <p className="project-description">
-                            Designed conversation management and message-history functionality to organize user interactions, maintain commu
-                            nication records, and provide a seamless chatting experience across the application.
-                        </p>
-                        <p className="project-description">
-                            Integrated MySQL for persistent storage of user information, conversations, and message history, and developed a
-                            responsive React interface supporting online/offline status and chat history
-                        </p>
-
-                        <div className="tech-stack">
-                            <span>React</span>
-                            <span>Spring Boot</span>
-                            <span>MySQL</span>
-                            <span>WebSocket</span>
-                            <span>Socket.IO</span>
-                        </div>
-                        <div className="project-buttons">
-                            <a href="https://github.com/REDDYPALLYNISHALREDDY/SYNORA-FRONTEND.git" target="_blank">GitHub</a>
-                        </div>
-                    </div>
-
 
                     <div className="glass project-card">
                         <h2 className="project-title">Smart Project & Team Managment System</h2>
@@ -141,7 +181,7 @@ function Projects() {
                     </div>
 
                     <div className="glass project-card">
-                        <h2 className="project-title">Full Stack E-Commerce Platform</h2>
+                        <h2 className="project-title">Nexora - E-Commerce Platform</h2>
 
                         <p className="project-description">
                             Developed a full-stack MERN E-Commerce Platform with secure JWT authentication, role-based access

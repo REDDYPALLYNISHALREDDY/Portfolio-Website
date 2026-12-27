@@ -9,9 +9,22 @@ function Trainings() {
                     <h1 className="section-title">ACHIEVEMENTS & CERTIFICATIONS</h1>
 
                     <div className="glass project-card">
+                        <h2 className="project-title">LeetCode Profile</h2>
+                        <p className="project-description">
+                            Solved 130+ problems on LeetCode
+                        </p>
+                        <div className="tech-stack">
+                            <span>Data Structures and Algorithms</span>
+                        </div>
+                        <div className="project-buttons">
+                            <a href="https://leetcode.com/NishalReddy" target="_blank" rel="noopener noreferrer"><FaExternalLinkAlt /> Profile</a>
+                        </div>
+                    </div>
+
+                    <div className="glass project-card">
                         <h2 className="project-title">Web Design and Development Workshop</h2>
                         <p className="project-description">
-                            Participated in Web Design Workshop (Mar 2024)
+                            Participated in Web Design and Development Workshop, Mar 2024
                         </p>
                         <div className="tech-stack">
                             <span>HTML</span>
@@ -28,7 +41,7 @@ function Trainings() {
                     <div className="glass project-card">
                         <h2 className="project-title">Participated in Hackathon</h2>
                         <p className="project-description">
-                            Participated in a hackathon event gaining real-time problem-solving experience (Feb 2024) 
+                            Participated in a hackathon event gaining real-time problem-solving experience, Feb 2024 
                         </p>
                         <div className="tech-stack">
                             <span>Problem Solving</span>
@@ -43,7 +56,7 @@ function Trainings() {
                     <div className="glass project-card">
                         <h2 className="project-title">Certified in C and Java Programming Course</h2>
                         <p className="project-description">
-                            Successfully completed foundational programming courses in C and Java (Jun 2023).
+                            Successfully completed foundational programming courses in C and Java, Jun 2023.
                         </p>
                         <div className="tech-stack">
                             <span>C</span>
@@ -58,7 +71,7 @@ function Trainings() {
                     <div className="glass project-card">
                         <h2 className="project-title">Cambridge English Empower C1 Level Course</h2>
                         <p className="project-description">
-                            Completed advanced English proficiency training from Cambridge (Oct 2023).
+                            Completed advanced English proficiency training from Cambridge, Oct 2023.
                         </p>
                         <div className="tech-stack">
                             <span>English Proficiency</span>
