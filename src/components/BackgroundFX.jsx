@@ -1,6 +1,357 @@
 
 import { useEffect, useRef } from "react";
 
+const ICONS = [
+  "code", "laptop", "database", "cloud", "terminal",
+  "cpu", "bulb", "atom", "git", "network",
+  "file", "brackets", "server", "gear", "binary",
+  "mobile", "rocket", "lock", "wifi", "globe",
+  "bug", "shield", "layers", "chart", "brain",
+  "circuit", "key", "mail", "clock", "folder",
+  "code", "database", "terminal", "cloud", "laptop",
+  "rocket", "cpu", "gear", "network", "server",
+  "atom", "mobile", "git", "bulb", "file"
+];
+
+const COLORS = [
+  "#00F5FF",
+  "#00FFD5",
+  "#35A7FF",
+  "#A18AFF",
+  "#00CFFF",
+  "#00FFB3",
+  "#568CFF",
+  "#35E6FF"
+];
+
+function drawDoodle(ctx, type) {
+  ctx.beginPath();
+
+  switch (type) {
+    case "code":
+    case "brackets":
+      ctx.moveTo(24, 12);
+      ctx.lineTo(9, 32);
+      ctx.lineTo(24, 52);
+      ctx.moveTo(40, 12);
+      ctx.lineTo(55, 32);
+      ctx.lineTo(40, 52);
+      ctx.moveTo(37, 8);
+      ctx.lineTo(27, 56);
+      ctx.stroke();
+      break;
+
+    case "laptop":
+      ctx.roundRect(10, 10, 44, 34, 4);
+      ctx.moveTo(5, 51);
+      ctx.lineTo(59, 51);
+      ctx.lineTo(54, 44);
+      ctx.moveTo(19, 23);
+      ctx.lineTo(27, 23);
+      ctx.moveTo(19, 31);
+      ctx.lineTo(44, 31);
+      ctx.stroke();
+      break;
+
+    case "database":
+    case "server":
+      ctx.ellipse(32, 13, 21, 8, 0, 0, Math.PI * 2);
+      ctx.moveTo(11, 13);
+      ctx.lineTo(11, 50);
+      ctx.moveTo(53, 13);
+      ctx.lineTo(53, 50);
+      ctx.ellipse(32, 50, 21, 8, 0, 0, Math.PI);
+      ctx.moveTo(11, 26);
+      ctx.ellipse(32, 26, 21, 8, 0, 0, Math.PI);
+      ctx.moveTo(11, 38);
+      ctx.ellipse(32, 38, 21, 8, 0, 0, Math.PI);
+      ctx.stroke();
+      break;
+
+    case "cloud":
+      ctx.arc(23, 34, 13, Math.PI * 0.8, Math.PI * 1.8);
+      ctx.arc(36, 24, 15, Math.PI, Math.PI * 1.9);
+      ctx.arc(48, 35, 11, Math.PI * 1.3, Math.PI * 0.5);
+      ctx.lineTo(20, 46);
+      ctx.stroke();
+      break;
+
+    case "terminal":
+      ctx.roundRect(7, 10, 50, 44, 5);
+      ctx.moveTo(7, 22);
+      ctx.lineTo(57, 22);
+      ctx.moveTo(17, 32);
+      ctx.lineTo(26, 39);
+      ctx.lineTo(17, 46);
+      ctx.moveTo(33, 45);
+      ctx.lineTo(46, 45);
+      ctx.stroke();
+      break;
+
+    case "cpu":
+    case "circuit":
+      ctx.roundRect(17, 17, 30, 30, 4);
+      ctx.roundRect(24, 24, 16, 16, 2);
+
+      for (let i = 0; i < 4; i++) {
+        const p = 22 + i * 7;
+        ctx.moveTo(p, 7);
+        ctx.lineTo(p, 17);
+        ctx.moveTo(p, 47);
+        ctx.lineTo(p, 57);
+        ctx.moveTo(7, p);
+        ctx.lineTo(17, p);
+        ctx.moveTo(47, p);
+        ctx.lineTo(57, p);
+      }
+      ctx.stroke();
+      break;
+
+    case "bulb":
+      ctx.arc(32, 27, 17, Math.PI, Math.PI * 2);
+      ctx.lineTo(48, 33);
+      ctx.lineTo(41, 43);
+      ctx.lineTo(23, 43);
+      ctx.lineTo(16, 33);
+      ctx.moveTo(25, 48);
+      ctx.lineTo(39, 48);
+      ctx.moveTo(27, 54);
+      ctx.lineTo(37, 54);
+      ctx.moveTo(32, 3);
+      ctx.lineTo(32, 7);
+      ctx.stroke();
+      break;
+
+    case "atom":
+    case "brain":
+      ctx.ellipse(32, 32, 25, 11, 0, 0, Math.PI * 2);
+      ctx.ellipse(32, 32, 25, 11, Math.PI / 3, 0, Math.PI * 2);
+      ctx.ellipse(32, 32, 25, 11, -Math.PI / 3, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(32, 32, 4, 0, Math.PI * 2);
+      ctx.fill();
+      break;
+
+    case "git":
+      ctx.moveTo(32, 8);
+      ctx.lineTo(55, 31);
+      ctx.lineTo(32, 55);
+      ctx.lineTo(9, 31);
+      ctx.closePath();
+      ctx.moveTo(23, 22);
+      ctx.lineTo(41, 40);
+      ctx.moveTo(23, 22);
+      ctx.lineTo(23, 42);
+      ctx.stroke();
+      [[23, 22], [41, 40], [23, 42]].forEach(([x, y]) => {
+        ctx.moveTo(x + 3, y);
+        ctx.arc(x, y, 3, 0, Math.PI * 2);
+      });
+      ctx.stroke();
+      break;
+
+    case "network":
+      ctx.moveTo(32, 32);
+      ctx.lineTo(10, 12);
+      ctx.moveTo(32, 32);
+      ctx.lineTo(54, 12);
+      ctx.moveTo(32, 32);
+      ctx.lineTo(10, 52);
+      ctx.moveTo(32, 32);
+      ctx.lineTo(54, 52);
+      ctx.stroke();
+
+      [[32, 32], [10, 12], [54, 12], [10, 52], [54, 52]]
+        .forEach(([x, y]) => {
+          ctx.beginPath();
+          ctx.arc(x, y, 5, 0, Math.PI * 2);
+          ctx.stroke();
+        });
+      break;
+
+    case "file":
+    case "folder":
+      ctx.moveTo(15, 7);
+      ctx.lineTo(39, 7);
+      ctx.lineTo(51, 19);
+      ctx.lineTo(51, 57);
+      ctx.lineTo(15, 57);
+      ctx.closePath();
+      ctx.moveTo(39, 7);
+      ctx.lineTo(39, 20);
+      ctx.lineTo(51, 20);
+      ctx.moveTo(23, 33);
+      ctx.lineTo(43, 33);
+      ctx.moveTo(23, 43);
+      ctx.lineTo(43, 43);
+      ctx.stroke();
+      break;
+
+    case "gear":
+      ctx.arc(32, 32, 17, 0, Math.PI * 2);
+      ctx.arc(32, 32, 7, 0, Math.PI * 2);
+
+      for (let i = 0; i < 8; i++) {
+        const a = i * Math.PI / 4;
+        ctx.moveTo(32 + Math.cos(a) * 19, 32 + Math.sin(a) * 19);
+        ctx.lineTo(32 + Math.cos(a) * 27, 32 + Math.sin(a) * 27);
+      }
+      ctx.stroke();
+      break;
+
+    case "binary":
+      ctx.font = "bold 16px monospace";
+      ctx.fillText("01", 12, 27);
+      ctx.fillText("10", 12, 47);
+      ctx.strokeRect(7, 8, 50, 50);
+      break;
+
+    case "mobile":
+      ctx.roundRect(19, 5, 26, 54, 5);
+      ctx.moveTo(27, 13);
+      ctx.lineTo(37, 13);
+      ctx.moveTo(29, 51);
+      ctx.lineTo(35, 51);
+      ctx.stroke();
+      break;
+
+    case "rocket":
+      ctx.moveTo(32, 5);
+      ctx.quadraticCurveTo(52, 19, 44, 42);
+      ctx.lineTo(32, 51);
+      ctx.lineTo(20, 42);
+      ctx.quadraticCurveTo(12, 19, 32, 5);
+      ctx.moveTo(20, 38);
+      ctx.lineTo(9, 47);
+      ctx.lineTo(19, 49);
+      ctx.moveTo(44, 38);
+      ctx.lineTo(55, 47);
+      ctx.lineTo(45, 49);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(32, 25, 6, 0, Math.PI * 2);
+      ctx.stroke();
+      break;
+
+    case "lock":
+      ctx.roundRect(12, 27, 40, 29, 5);
+      ctx.roundRect(21, 9, 22, 27, 10);
+      ctx.moveTo(32, 38);
+      ctx.lineTo(32, 46);
+      ctx.stroke();
+      break;
+
+    case "wifi":
+      ctx.arc(32, 43, 5, Math.PI, Math.PI * 2);
+      ctx.moveTo(18, 34);
+      ctx.arc(32, 34, 14, Math.PI * 1.15, Math.PI * 1.85);
+      ctx.moveTo(9, 24);
+      ctx.arc(32, 24, 23, Math.PI * 1.15, Math.PI * 1.85);
+      ctx.stroke();
+      break;
+
+    case "globe":
+      ctx.arc(32, 32, 24, 0, Math.PI * 2);
+      ctx.ellipse(32, 32, 11, 24, 0, 0, Math.PI * 2);
+      ctx.moveTo(8, 32);
+      ctx.lineTo(56, 32);
+      ctx.moveTo(13, 20);
+      ctx.lineTo(51, 20);
+      ctx.moveTo(13, 44);
+      ctx.lineTo(51, 44);
+      ctx.stroke();
+      break;
+
+    case "bug":
+      ctx.arc(32, 34, 15, 0, Math.PI * 2);
+      ctx.moveTo(32, 19);
+      ctx.lineTo(32, 49);
+      ctx.moveTo(18, 28);
+      ctx.lineTo(8, 21);
+      ctx.moveTo(46, 28);
+      ctx.lineTo(56, 21);
+      ctx.moveTo(17, 40);
+      ctx.lineTo(7, 44);
+      ctx.moveTo(47, 40);
+      ctx.lineTo(57, 44);
+      ctx.moveTo(23, 19);
+      ctx.lineTo(17, 9);
+      ctx.moveTo(41, 19);
+      ctx.lineTo(47, 9);
+      ctx.stroke();
+      break;
+
+    case "shield":
+      ctx.moveTo(32, 5);
+      ctx.lineTo(53, 14);
+      ctx.lineTo(50, 38);
+      ctx.quadraticCurveTo(45, 51, 32, 58);
+      ctx.quadraticCurveTo(19, 51, 14, 38);
+      ctx.lineTo(11, 14);
+      ctx.closePath();
+      ctx.moveTo(22, 31);
+      ctx.lineTo(29, 39);
+      ctx.lineTo(43, 23);
+      ctx.stroke();
+      break;
+
+    case "layers":
+      ctx.moveTo(32, 7);
+      ctx.lineTo(56, 22);
+      ctx.lineTo(32, 37);
+      ctx.lineTo(8, 22);
+      ctx.closePath();
+      ctx.moveTo(8, 32);
+      ctx.lineTo(32, 47);
+      ctx.lineTo(56, 32);
+      ctx.moveTo(8, 42);
+      ctx.lineTo(32, 57);
+      ctx.lineTo(56, 42);
+      ctx.stroke();
+      break;
+
+    case "chart":
+      ctx.moveTo(10, 8);
+      ctx.lineTo(10, 54);
+      ctx.lineTo(57, 54);
+      ctx.moveTo(16, 43);
+      ctx.lineTo(27, 32);
+      ctx.lineTo(36, 39);
+      ctx.lineTo(52, 16);
+      ctx.stroke();
+      break;
+
+    case "key":
+      ctx.arc(22, 27, 13, 0, Math.PI * 2);
+      ctx.moveTo(35, 27);
+      ctx.lineTo(57, 27);
+      ctx.lineTo(57, 36);
+      ctx.lineTo(49, 36);
+      ctx.lineTo(49, 32);
+      ctx.lineTo(42, 32);
+      ctx.stroke();
+      break;
+
+    case "mail":
+      ctx.roundRect(7, 14, 50, 36, 4);
+      ctx.moveTo(8, 17);
+      ctx.lineTo(32, 36);
+      ctx.lineTo(56, 17);
+      ctx.stroke();
+      break;
+
+    case "clock":
+      ctx.arc(32, 32, 24, 0, Math.PI * 2);
+      ctx.moveTo(32, 15);
+      ctx.lineTo(32, 32);
+      ctx.lineTo(45, 39);
+      ctx.stroke();
+      break;
+  }
+}
+
+
 export default function BackgroundFX() {
   const canvasRef = useRef(null);
 
@@ -10,411 +361,240 @@ export default function BackgroundFX() {
 
     if (!canvas || !ctx) return;
 
-    const motionPreference = window.matchMedia(
+    const reducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
     );
 
     let width = 0;
     let height = 0;
     let dpr = 1;
-    let frameId = 0;
+    let animationId = 0;
     let time = 0;
-    let running = false;
+    let doodles = [];
 
-    let particles = [];
-    let stars = [];
+    function random(seed, n) {
+      const value =
+        Math.sin(seed * 127.1 + n * 311.7) * 43758.5453;
 
-    const mouse = { x: -1000, y: -1000, active: false };
-
-    const random = (min, max) =>
-      min + Math.random() * (max - min);
+      return value - Math.floor(value);
+    }
 
     function resize() {
       width = window.innerWidth;
       height = window.innerHeight;
+
       dpr = Math.min(window.devicePixelRatio || 1, 1.5);
 
       canvas.width = Math.round(width * dpr);
       canvas.height = Math.round(height * dpr);
-      canvas.style.width = `${width}px`;
-      canvas.style.height = `${height}px`;
 
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      // Dense particles form the glowing cosmic vortex.
-      
-const count = Math.min(
-  2200,
-  Math.max(1200, Math.floor((width * height) / 550))
-);
+      const cell = width < 600 ? 52 : 68;
 
-particles = Array.from({ length: count }, (_, i) => {
-  const angle = random(0, Math.PI * 2);
+      const columns = Math.ceil(width / cell) + 2;
+      const rows = Math.ceil(height / cell) + 2;
 
-  return {
-    angle,
-    radius: Math.sqrt(Math.random()),
-    speed: random(0.001, 0.005),
-    size: random(0.4, 1.8),
-    phase: random(0, Math.PI * 2),
-    orbit: random(0.65, 1.15),
-    stretch: random(0.75, 1.2),
-    color: Math.random(),
-    alpha: random(0.35, 1),
-    seed: i,
-    x: 0,
-    y: 0,
-    previousX: 0,
-    previousY: 0,
-  };
-});
+      doodles = [];
 
+      for (let row = 0; row < rows; row++) {
+        for (let col = 0; col < columns; col++) {
+          const index = row * columns + col;
 
-      stars = Array.from({ length: 100 }, () => ({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        size: random(0.3, 1.1),
-        phase: random(0, Math.PI * 2),
-      }));
-    }
+          doodles.push({
+            type: ICONS[
+              Math.floor(random(index, 1) * ICONS.length)
+            ],
 
-    // Responsive vortex center, placed behind the portfolio content.
-    
-function getVortex() {
-  return {
-    x: width * 0.5,
-    y: height * 0.48,
-    radius: Math.max(width * 0.68, height * 1.05),
-  };
-}
+            x: col * cell + random(index, 2) * cell,
+            y: row * cell + random(index, 3) * cell,
 
+            size: 29 + random(index, 4) * 25,
 
-    function particleColor(p, alpha) {
-      if (p.color < 0.42) {
-        return `rgba(0, 190, 255, ${alpha})`;
-      }
+            rotation: random(index, 5) * Math.PI * 2,
+            speed: 0.12 + random(index, 6) * 0.25,
+            phase: random(index, 7) * Math.PI * 2,
 
-      if (p.color < 0.72) {
-        return `rgba(35, 90, 255, ${alpha})`;
-      }
+            color: COLORS[
+              Math.floor(random(index, 8) * COLORS.length)
+            ],
 
-      if (p.color < 0.91) {
-        return `rgba(145, 65, 255, ${alpha})`;
-      }
-
-      return `rgba(0, 255, 235, ${alpha})`;
-    }
-
-    // Create a dark sphere with a luminous event horizon.
-    function drawCore(cx, cy, radius) {
-      const coreRadius = radius * 0.25;
-
-      const glow = ctx.createRadialGradient(
-        cx, cy, coreRadius * 0.65,
-        cx, cy, radius * 1.04
-      );
-
-      glow.addColorStop(0, "rgba(0, 0, 0, 0)");
-      glow.addColorStop(0.36, "rgba(0, 15, 65, 0.06)");
-      glow.addColorStop(0.58, "rgba(0, 135, 255, 0.12)");
-      glow.addColorStop(0.72, "rgba(0, 235, 255, 0.17)");
-      glow.addColorStop(0.83, "rgba(90, 35, 255, 0.12)");
-      glow.addColorStop(1, "rgba(0, 0, 0, 0)");
-
-      ctx.fillStyle = glow;
-      ctx.beginPath();
-      ctx.arc(cx, cy, radius * 1.04, 0, Math.PI * 2);
-      ctx.fill();
-
-      const sphere = ctx.createRadialGradient(
-        cx - coreRadius * 0.3,
-        cy - coreRadius * 0.35,
-        coreRadius * 0.03,
-        cx,
-        cy,
-        coreRadius * 1.15
-      );
-
-      sphere.addColorStop(0, "rgba(1, 7, 23, 0.98)");
-      sphere.addColorStop(0.55, "rgba(0, 4, 18, 0.99)");
-      sphere.addColorStop(0.82, "rgba(0, 12, 39, 0.98)");
-      sphere.addColorStop(0.94, "rgba(0, 75, 135, 0.8)");
-      sphere.addColorStop(1, "rgba(0, 230, 255, 0.15)");
-
-      ctx.beginPath();
-      ctx.arc(cx, cy, coreRadius, 0, Math.PI * 2);
-      ctx.fillStyle = sphere;
-      ctx.fill();
-
-      // Fine luminous rim.
-      ctx.beginPath();
-      ctx.ellipse(
-        cx,
-        cy,
-        coreRadius * 1.02,
-        coreRadius * 0.98,
-        -0.12,
-        0,
-        Math.PI * 2
-      );
-
-      ctx.strokeStyle = "rgba(0, 220, 255, 0.32)";
-      ctx.lineWidth = 1.3;
-      ctx.stroke();
-    }
-
-    // Particle flow bends around the dark central sphere.
-    function updateParticles(vortex) {
-      const { x: cx, y: cy, radius } = vortex;
-
-      particles.forEach((p) => {
-        p.previousX = p.x;
-        p.previousY = p.y;
-
-        p.angle += p.speed * (p.radius < 0.35 ? -1.2 : 1);
-
-        const wave =
-          Math.sin(time * 0.018 + p.phase + p.angle * 3) * 0.018;
-
-        const r = Math.max(
-          0.28,
-          p.radius + wave +
-            Math.sin(time * 0.006 + p.phase) * 0.025
-        );
-
-        const angle = p.angle + Math.sin(time * 0.004 + p.phase) * 0.16;
-
-        const flatten = 0.7 + p.radius * 0.14;
-
-        p.x =
-          cx +
-          Math.cos(angle) * radius * r * p.orbit;
-
-        p.y =
-          cy +
-          Math.sin(angle) * radius * r * flatten * p.stretch;
-
-        // Cursor gently bends nearby particles.
-        if (mouse.active) {
-          const dx = p.x - mouse.x;
-          const dy = p.y - mouse.y;
-          const distance = Math.hypot(dx, dy);
-
-          if (distance < 130 && distance > 0) {
-            const force = (130 - distance) / 130;
-
-            p.x += (dx / distance) * force * 1.3;
-            p.y += (dy / distance) * force * 1.3;
-          }
+            opacity: 0.65 + random(index, 9) * 0.20
+          });
         }
-      });
+      }
     }
 
-    // Draw the dense, colorful particle cloud.
-    function drawParticles(vortex) {
-      const { x: cx, y: cy, radius } = vortex;
+    // Deep dark background
+    function drawBackground() {
+      const gradient = ctx.createLinearGradient(
+        0, 0, width, height
+      );
 
-      ctx.save();
-      ctx.globalCompositeOperation = "lighter";
+      gradient.addColorStop(0, "#020711");
+      gradient.addColorStop(0.5, "#061426");
+      gradient.addColorStop(1, "#020711");
 
-      particles.forEach((p) => {
-        const dx = p.x - cx;
-        const dy = p.y - cy;
-        const distance = Math.hypot(dx, dy);
+      ctx.fillStyle = gradient;
+      ctx.fillRect(0, 0, width, height);
+    }
 
-        // Keep the event horizon visually dark.
-        if (distance < radius * 0.23) return;
+    // Animated doodles
+    function drawDoodles() {
+      doodles.forEach((doodle) => {
+        const floatY =
+          Math.sin(time * 0.45 + doodle.phase) * 15;
+
+        const floatX =
+          Math.cos(time * 0.30 + doodle.phase) * 11;
+
+        const rotation =
+          doodle.rotation +
+          Math.sin(time * 0.25 + doodle.phase) * 0.10;
 
         const pulse =
-          0.65 + Math.sin(time * 0.03 + p.phase) * 0.35;
+          0.90 +
+          Math.sin(time * 0.65 + doodle.phase) * 0.10;
 
-        const alpha = p.alpha * pulse * 0.65;
+        ctx.save();
 
-        // Curved light trails.
-        if (p.previousX !== 0 && p.previousY !== 0) {
-          ctx.beginPath();
-          ctx.moveTo(p.previousX, p.previousY);
-          ctx.lineTo(p.x, p.y);
-
-          ctx.strokeStyle = particleColor(p, alpha * 0.65);
-          ctx.lineWidth = p.size * 0.85;
-          ctx.stroke();
-        }
-
-        // Individual glowing particles.
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.size * pulse, 0, Math.PI * 2);
-
-        ctx.fillStyle = particleColor(p, alpha);
-        ctx.fill();
-      });
-
-      ctx.restore();
-    }
-
-    // Long flowing spiral ribbons around the sphere.
-    function drawSpiralRibbons(vortex) {
-      const { x: cx, y: cy, radius } = vortex;
-
-      ctx.save();
-      ctx.globalCompositeOperation = "lighter";
-
-      for (let band = 0; band < 9; band++) {
-        const startAngle = time * 0.004 + band * 0.7;
-        const bandRadius = radius * (0.38 + band * 0.047);
-
-        ctx.beginPath();
-
-        for (let i = 0; i <= 180; i++) {
-          const t = i / 180;
-          const angle = startAngle + t * Math.PI * 2.5;
-
-          const r =
-            bandRadius +
-            Math.sin(t * 12 + time * 0.012 + band) * radius * 0.035;
-
-          const x = cx + Math.cos(angle) * r;
-          const y =
-            cy +
-            Math.sin(angle) * r *
-              (0.67 + Math.sin(time * 0.003 + band) * 0.035);
-
-          if (i === 0) ctx.moveTo(x, y);
-          else ctx.lineTo(x, y);
-        }
-
-        const gradient = ctx.createLinearGradient(
-          cx - radius,
-          cy - radius,
-          cx + radius,
-          cy + radius
+        ctx.translate(
+          doodle.x + floatX,
+          doodle.y + floatY
         );
 
-        gradient.addColorStop(0, "rgba(0, 100, 255, 0.015)");
-        gradient.addColorStop(0.35, "rgba(0, 220, 255, 0.15)");
-        gradient.addColorStop(0.65, "rgba(125, 50, 255, 0.2)");
-        gradient.addColorStop(1, "rgba(0, 200, 255, 0.025)");
+        ctx.rotate(rotation);
 
-        ctx.strokeStyle = gradient;
-        ctx.lineWidth = band % 3 === 0 ? 1.7 : 0.85;
-        ctx.stroke();
-      }
+        ctx.scale(
+          doodle.size / 64,
+          doodle.size / 64
+        );
 
-      ctx.restore();
-    }
+        ctx.globalAlpha = doodle.opacity * pulse;
 
-    // Tiny stars add depth without overwhelming the website.
-    function drawStars() {
-      stars.forEach((star) => {
-        const alpha =
-          0.15 + (Math.sin(time * 0.025 + star.phase) + 1) * 0.16;
+        ctx.strokeStyle = doodle.color;
+        ctx.fillStyle = doodle.color;
 
-        ctx.beginPath();
-        ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(100, 205, 255, ${alpha})`;
-        ctx.fill();
+        ctx.lineWidth = 2.8;
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+
+        ctx.shadowColor = doodle.color;
+        ctx.shadowBlur = 13;
+
+        drawDoodle(ctx, doodle.type);
+
+        ctx.restore();
       });
     }
 
-    function drawCursorGlow() {
-      if (!mouse.active) return;
-
-      const glow = ctx.createRadialGradient(
-        mouse.x, mouse.y, 0,
-        mouse.x, mouse.y, 160
+    // Dark overlay for text readability
+    function drawReadabilityOverlay() {
+      const gradient = ctx.createLinearGradient(
+        0, 0, width * 0.82, 0
       );
 
-      glow.addColorStop(0, "rgba(0, 180, 255, 0.08)");
-      glow.addColorStop(1, "rgba(0, 180, 255, 0)");
-
-      ctx.fillStyle = glow;
-      ctx.fillRect(
-        mouse.x - 160,
-        mouse.y - 160,
-        320,
-        320
+      gradient.addColorStop(
+        0,
+        "rgba(2, 7, 17, 0.72)"
       );
+
+      gradient.addColorStop(
+        0.45,
+        "rgba(2, 7, 17, 0.58)"
+      );
+
+      gradient.addColorStop(
+        0.75,
+        "rgba(2, 7, 17, 0.25)"
+      );
+
+      gradient.addColorStop(
+        1,
+        "rgba(2, 7, 17, 0.05)"
+      );
+
+      ctx.fillStyle = gradient;
+      ctx.fillRect(0, 0, width, height);
+
+      // Navigation readability
+      const topGradient = ctx.createLinearGradient(
+        0, 0, 0, 130
+      );
+
+      topGradient.addColorStop(
+        0,
+        "rgba(2, 7, 17, 0.45)"
+      );
+
+      topGradient.addColorStop(
+        1,
+        "rgba(2, 7, 17, 0)"
+      );
+
+      ctx.fillStyle = topGradient;
+      ctx.fillRect(0, 0, width, 130);
+    }
+
+    // Floating glowing particles
+    function drawParticles() {
+      for (let i = 0; i < 100; i++) {
+        const x = (i * 97.5) % width;
+
+        const y =
+          (i * 71.7 + time * (8 + (i % 4) * 3)) %
+          height;
+
+        ctx.beginPath();
+
+        ctx.arc(
+          x,
+          y,
+          1.5 + (i % 3) * 0.5,
+          0,
+          Math.PI * 2
+        );
+
+        ctx.fillStyle = "rgba(0, 235, 255, 0.65)";
+
+        ctx.shadowColor = "#00E5FF";
+        ctx.shadowBlur = 10;
+
+        ctx.fill();
+      }
+
+      ctx.shadowBlur = 0;
     }
 
     function render() {
-      if (!running) return;
-
-      time += 1;
-
-      ctx.clearRect(0, 0, width, height);
-
-      const vortex = getVortex();
-
-      drawStars();
-      drawSpiralRibbons(vortex);
-      updateParticles(vortex);
-      drawParticles(vortex);
-      drawCore(vortex.x, vortex.y, vortex.radius);
-      drawCursorGlow();
-
-      if (!motionPreference.matches) {
-        frameId = requestAnimationFrame(render);
-      }
+      drawBackground();
+      drawDoodles();
+      drawParticles();
+      drawReadabilityOverlay();
     }
 
-    
-function drawFullScreenGlow() {
-  const glow = ctx.createRadialGradient(
-    width * 0.5,
-    height * 0.48,
-    0,
-    width * 0.5,
-    height * 0.48,
-    Math.max(width, height) * 0.75
-  );
+    // Smooth animation loop
+    function animate() {
+      time += 0.016;
 
-  glow.addColorStop(0, "rgba(0, 65, 125, 0.13)");
-  glow.addColorStop(0.4, "rgba(0, 100, 155, 0.09)");
-  glow.addColorStop(0.75, "rgba(0, 55, 100, 0.07)");
-  glow.addColorStop(1, "rgba(0, 0, 0, 0)");
+      render();
 
-  ctx.fillStyle = glow;
-  ctx.fillRect(0, 0, width, height);
-}
-
+      if (!reducedMotion.matches) {
+        animationId = requestAnimationFrame(animate);
+      }
+    }
 
     function start() {
-      cancelAnimationFrame(frameId);
-      running = true;
+      cancelAnimationFrame(animationId);
 
-      if (motionPreference.matches) {
-        ctx.clearRect(0, 0, width, height);
-        drawFullScreenGlow();
-
-        const vortex = getVortex();
-
-        updateParticles(vortex);
-        drawStars();
-        drawSpiralRibbons(vortex);
-        drawParticles(vortex);
-        drawCore(vortex.x, vortex.y, vortex.radius);
-
-        return;
+      if (reducedMotion.matches) {
+        render();
+      } else {
+        animationId = requestAnimationFrame(animate);
       }
-
-      frameId = requestAnimationFrame(render);
     }
 
-    function onPointerMove(event) {
-      mouse.x = event.clientX;
-      mouse.y = event.clientY;
-      mouse.active = true;
-    }
-
-    function onPointerLeave() {
-      mouse.active = false;
-    }
-
-    function onMotionChange() {
-      start();
-    }
-
-    function onResize() {
+    function handleResize() {
       resize();
       start();
     }
@@ -422,27 +602,23 @@ function drawFullScreenGlow() {
     resize();
     start();
 
-    window.addEventListener("resize", onResize, { passive: true });
-    window.addEventListener("pointermove", onPointerMove, {
-      passive: true,
-    });
-    window.addEventListener("pointerleave", onPointerLeave, {
-      passive: true,
+    window.addEventListener("resize", handleResize, {
+      passive: true
     });
 
-    motionPreference.addEventListener("change", onMotionChange);
+    reducedMotion.addEventListener("change", start);
 
     return () => {
-      running = false;
-      cancelAnimationFrame(frameId);
+      cancelAnimationFrame(animationId);
 
-      window.removeEventListener("resize", onResize);
-      window.removeEventListener("pointermove", onPointerMove);
-      window.removeEventListener("pointerleave", onPointerLeave);
+      window.removeEventListener(
+        "resize",
+        handleResize
+      );
 
-      motionPreference.removeEventListener(
+      reducedMotion.removeEventListener(
         "change",
-        onMotionChange
+        start
       );
     };
   }, []);
