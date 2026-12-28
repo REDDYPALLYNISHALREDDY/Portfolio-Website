@@ -1029,7 +1029,7 @@ section {
   .hero-img {
     width: 240px;
     height: 240px;
-    border-radius: 20%;
+    border-radius: 70%;
     margin-left: 0;
     object-fit: cover;
     object-position: top center;
