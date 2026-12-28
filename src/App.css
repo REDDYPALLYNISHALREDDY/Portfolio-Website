@@ -1022,14 +1022,14 @@ section {
   }
 
   .photo-wrapper::before {
-    width: 252px;
-    height: 252px;
+    width: 250px;
+    height: 250px;
   }
 
   .hero-img {
     width: 240px;
     height: 240px;
-    border-radius: 30%;
+    border-radius: 50%;
     margin-left: 0;
     object-fit: cover;
     object-position: top center;
